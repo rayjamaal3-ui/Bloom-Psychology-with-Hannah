@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Work+Sans:wght@300;400;500;600&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --sand: #F5F2EA;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  background-color: var(--sand);
+  font-feature-settings: "ss01";
+}
+
+/* Signature italic display line, used for the brand's core statements */
+.signature-line {
+  font-family: 'Fraunces', serif;
+  font-style: italic;
+  font-weight: 400;
+}
+
+/* Hairline divider matching the brand's minimal, spacious visual language */
+.hairline {
+  height: 1px;
+  background: #DDD5C0;
+}
+
+/* Reveal-on-scroll utility, toggled via IntersectionObserver in main.js */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.9s cubic-bezier(0.22,1,0.36,1), transform 0.9s cubic-bezier(0.22,1,0.36,1);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* Visible keyboard focus, kept consistent across the site */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid #2E4635;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Nav link underline-on-hover, understated */
+.nav-link {
+  position: relative;
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 1px;
+  background: #2E4635;
+  transition: width 0.4s cubic-bezier(0.22,1,0.36,1);
+}
+.nav-link:hover::after,
+.nav-link[aria-current="page"]::after {
+  width: 100%;
+}
+
+/* Ring diagram interactive labels (Approach page) */
+.ring-stage {
+  cursor: pointer;
+  transition: transform 0.5s cubic-bezier(0.22,1,0.36,1);
+}
+.ring-stage:hover circle,
+.ring-stage:focus circle {
+  transform-origin: center;
+}
+
+/* Buttons */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #2E4635;
+  color: #F5F2EA;
+  padding: 0.9rem 1.9rem;
+  border-radius: 999px;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.01em;
+  transition: background 0.35s ease, transform 0.35s ease;
+}
+.btn-primary:hover {
+  background: #1F3226;
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  color: #2E4635;
+  padding: 0.9rem 1.9rem;
+  border-radius: 999px;
+  border: 1px solid #2E4635;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  transition: background 0.35s ease, color 0.35s ease;
+}
+.btn-secondary:hover {
+  background: #2E4635;
+  color: #F5F2EA;
+}
+
+/* Mobile nav */
+#mobile-menu {
+  transition: max-height 0.5s cubic-bezier(0.22,1,0.36,1), opacity 0.4s ease;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+}
+#mobile-menu.open {
+  max-height: 32rem;
+  opacity: 1;
+}

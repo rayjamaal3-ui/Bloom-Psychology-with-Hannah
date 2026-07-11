@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Journey &mdash; Bloom | Psychology with Hannah</title>
+<meta name="description" content="From initial inquiry to closure, the Bloom client journey is designed to feel safe, clear and supportive at every stage.">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="js/tailwind-config.js"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-sand text-ink font-body antialiased">
+
+<header class="fixed top-0 left-0 right-0 z-50 bg-sand/90 backdrop-blur-sm border-b border-sand-line">
+  <div class="max-w-6xl mx-auto px-6 md:px-10 flex items-center justify-between h-20">
+    <a href="index.html" class="font-display text-2xl text-forest tracking-tight">Bloom</a>
+    <nav class="hidden md:flex items-center gap-10 font-utility text-sm text-ink-soft">
+      <a href="index.html" class="nav-link hover:text-forest">Home</a>
+      <a href="approach.html" class="nav-link hover:text-forest">Approach</a>
+      <a href="services.html" class="nav-link hover:text-forest">Services</a>
+      <a href="journey.html" aria-current="page" class="nav-link text-forest">The Journey</a>
+      <a href="about.html" class="nav-link hover:text-forest">About</a>
+    </nav>
+    <a href="contact.html" class="hidden md:inline-flex btn-primary !py-2.5 !px-6 !text-sm">Begin a Conversation</a>
+    <button id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden text-forest" aria-label="Toggle menu">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+  <div id="mobile-menu" class="md:hidden bg-sand border-b border-sand-line px-6">
+    <div class="flex flex-col gap-5 py-6 font-utility text-sm">
+      <a href="index.html" class="text-ink-soft">Home</a>
+      <a href="approach.html" class="text-ink-soft">Approach</a>
+      <a href="services.html" class="text-ink-soft">Services</a>
+      <a href="journey.html" class="text-forest">The Journey</a>
+      <a href="about.html" class="text-ink-soft">About</a>
+      <a href="contact.html" class="btn-primary !py-2.5 !px-6 !text-sm justify-center mt-2">Begin a Conversation</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="pt-40 pb-16 md:pt-52 md:pb-24 max-w-4xl mx-auto px-6 md:px-10 text-center">
+    <p class="reveal font-utility text-xs tracking-eyebrow uppercase text-clay mb-5">The Client Journey</p>
+    <h1 class="reveal font-display text-4xl md:text-5xl text-forest leading-tight mb-6">Safe, clear, and supportive &mdash; from first contact to closure.</h1>
+    <p class="reveal text-lg text-ink-soft leading-relaxed max-w-2xl mx-auto">Each stage is intentional, humane and paced according to individual readiness.</p>
+  </section>
+
+  <!-- STEPPER / ACCORDION -->
+  <section class="max-w-4xl mx-auto px-6 md:px-10 pb-24 md:pb-32">
+    <div class="reveal border-t border-sand-line">
+
+      <!-- Stage 1 -->
+      <div class="border-b border-sand-line">
+        <button data-journey-trigger aria-expanded="true" aria-controls="stage-1" class="w-full flex items-center justify-between gap-6 py-8 text-left group">
+          <span class="flex items-center gap-6">
+            <span class="font-display text-2xl text-sage w-10 flex-shrink-0">01</span>
+            <span class="font-display text-xl md:text-2xl text-forest">Initial Inquiry &mdash; A Safe First Step</span>
+          </span>
+          <svg data-chevron class="w-5 h-5 text-forest flex-shrink-0 transition-transform duration-500" style="transform: rotate(180deg);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div id="stage-1" style="max-height: 500px;" class="overflow-hidden transition-all duration-500 ease-bloom">
+          <div class="pb-9 pl-16 pr-6">
+            <p class="text-ink-soft leading-relaxed mb-5">Clients reach out through phone, message, referral or online booking. The response is warm, respectful and informative &mdash; focused on helping the client feel welcomed rather than assessed. The goal is emotional safety and clarity, not pressure.</p>
+            <ul class="space-y-2 text-sm text-ink-soft">
+              <li class="flex gap-3"><span class="text-sage">&middot;</span>Basic needs and concerns are briefly understood</li>
+              <li class="flex gap-3"><span class="text-sage">&middot;</span>Services and next steps are clearly explained</li>
+              <li class="flex gap-3"><span class="text-sage">&middot;</span>Urgent risk is screened and referred appropriately if needed</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stage 2 -->
+      <div class="border-b border-sand-line">
+        <button data-journey-trigger aria-expanded="false" aria-controls="stage-2" class="w-full flex items-center justify-between gap-6 py-8 text-left group">
+          <span class="flex items-center gap-6">
+            <span class="font-display text-2xl text-sage w-10 flex-shrink-0">02</span>
+            <span class="font-display text-xl md:text-2xl text-forest">Intake &amp; Understanding &mdash; Listening Before Direction</span>
+          </span>
+          <svg data-chevron class="w-5 h-5 text-forest flex-shrink-0 transition-transform duration-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div id="stage-2" style="max-height: 0px;" class="overflow-hidden transition-all duration-500 ease-bloom">
+          <div class="pb-9 pl-16 pr-6">
+            <p class="text-ink-soft leading-relaxed mb-5">The first formal session focuses on deeply understanding the client's story, current challenges, history, strengths, and hopes for change. Clients should leave this stage feeling heard, respected and gently hopeful.</p>
+            <ul class="space-y-2 text-sm text-ink-soft">
+              <li class="flex gap-3"><span class="text-sage">&middot;</span>Emotional, relational, and lifestyle context</li>
+              <li class="flex gap-3"><span class="text-sage">&middot;</span>Mental health history and current functioning</li>
+              <li class="flex gap-3"><span class="text-sage">&middot;</span>Collaborative identification of priorities and goals</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stage 3 -->
+      <div class="border-b border-sand-line">
+        <button data-journey-trigger aria-expanded="false" aria-controls="stage-3" class="w-full flex items-center justify-between gap-6 py-8 text-left group">
+          <span class="flex items-center gap-6">
+            <span class="font-display text-2xl text-sage w-10 flex-shrink-0">03</span>
+            <span class="font-display text-xl md:text-2xl text-forest">Collaborative Care Plan &mdash; Choosing the Path Together</span>
+          </span>
+          <svg data-chevron class="w-5 h-5 text-forest flex-shrink-0 transition-transform duration-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div id="stage-3" style="max-height: 0px;" class="overflow-hidden transition-all duration-500 ease-bloom">
+          <div class="pb-9 pl-16 pr-6">
+            <p class="text-ink-soft leading-relaxed mb-5">Therapist and client agree on a flexible direction for care based on insight from the intake process. The plan remains adaptable, honoring that growth is not linear.</p>
+            <ul class="space-y-2 text-sm text-ink-soft">
+              <li class="flex gap-3"><span class="text-sage">&middot;</span>Therapy focus areas</li>
+              <li class="flex gap-3"><span class="text-sage">&middot;</span>Recommended session frequency</li>
+              <li class="flex gap-3"><span class="text-sage">&middot;</span>Useful wellness supports or skill-building</li>
+              <li class="flex gap-3"><span class="text-sage">&middot;</span>Expected pace of progress</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stage 4 -->
+      <div class="border-b border-sand-line">
+        <button data-journey-trigger aria-expanded="false" aria-controls="stage-4" class="w-full flex items-center justify-between gap-6 py-8 text-left group">
+          <span class="flex items-center gap-6">
+            <span class="font-display text-2xl text-sage w-10 flex-shrink-0">04</span>
+            <span class="font-display text-xl md:text-2xl text-forest">Ongoing Therapy &amp; Wellness Integration &mdash; The Work of Change</span>
+          </span>
+          <svg data-chevron class="w-5 h-5 text-forest flex-shrink-0 transition-transform duration-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div id="stage-4" style="max-height: 0px;" class="overflow-hidden transition-all duration-500 ease-bloom">
+          <div class="pb-9 pl-16 pr-6">
+            <p class="text-ink-soft leading-relaxed mb-5">This phase forms the heart of the therapeutic relationship. Sessions support insight, emotional regulation, behavioral change, and healthier daily living. Progress is understood as steady and meaningful, not rushed.</p>
+            <ul class="space-y-2 text-sm text-ink-soft">
+              <li class="flex gap-3"><span class="text-sage">&middot;</span>A consistent, trusting therapeutic space</li>
+              <li class="flex gap-3"><span class="text-sage">&middot;</span>Practical tools alongside deeper reflection</li>
+              <li class="flex gap-3"><span class="text-sage">&middot;</span>Gradual strengthening of coping, clarity, and balance</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stage 5 -->
+      <div class="border-b border-sand-line">
+        <button data-journey-trigger aria-expanded="false" aria-controls="stage-5" class="w-full flex items-center justify-between gap-6 py-8 text-left group">
+          <span class="flex items-center gap-6">
+            <span class="font-display text-2xl text-sage w-10 flex-shrink-0">05</span>
+            <span class="font-display text-xl md:text-2xl text-forest">Review, Transition &amp; Closure &mdash; Ending with Strength</span>
+          </span>
+          <svg data-chevron class="w-5 h-5 text-forest flex-shrink-0 transition-transform duration-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div id="stage-5" style="max-height: 0px;" class="overflow-hidden transition-all duration-500 ease-bloom">
+          <div class="pb-9 pl-16 pr-6">
+            <p class="text-ink-soft leading-relaxed mb-5">As stability and self-trust grow, therapy shifts toward reflection, consolidation of learning, and intentional closure or reduced frequency. Closure is treated not as an ending, but as evidence of strengthened wellbeing.</p>
+            <ul class="space-y-2 text-sm text-ink-soft">
+              <li class="flex gap-3"><span class="text-sage">&middot;</span>Recognition of growth and resilience</li>
+              <li class="flex gap-3"><span class="text-sage">&middot;</span>Confidence in independent coping</li>
+              <li class="flex gap-3"><span class="text-sage">&middot;</span>Healthy, respectful ending of the therapeutic relationship</li>
+              <li class="flex gap-3"><span class="text-sage">&middot;</span>Clear pathways for future support if ever needed</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROGRESS INDICATORS -->
+  <section class="bg-sand-deep/60 border-y border-sand-line py-24 md:py-32">
+    <div class="max-w-5xl mx-auto px-6 md:px-10">
+      <div class="reveal max-w-2xl mb-14">
+        <p class="font-utility text-xs tracking-eyebrow uppercase text-clay mb-4">Indicators of Positive Progress</p>
+        <h2 class="font-display text-3xl md:text-4xl text-forest">Change is gradual, personal, and sustainable.</h2>
+      </div>
+      <div class="reveal grid sm:grid-cols-2 gap-6">
+        <div class="bg-sand rounded-2xl p-8 border border-sand-line">
+          <p class="text-ink-soft">Improved emotional awareness and regulation</p>
+        </div>
+        <div class="bg-sand rounded-2xl p-8 border border-sand-line">
+          <p class="text-ink-soft">Healthier coping and daily functioning</p>
+        </div>
+        <div class="bg-sand rounded-2xl p-8 border border-sand-line">
+          <p class="text-ink-soft">Greater clarity, meaning, and self-trust</p>
+        </div>
+        <div class="bg-sand rounded-2xl p-8 border border-sand-line">
+          <p class="text-ink-soft">More balanced relationships and routines</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="max-w-4xl mx-auto px-6 md:px-10 py-24 md:py-32 text-center">
+    <h2 class="reveal font-display text-3xl md:text-4xl text-forest mb-6">Your first step can be this small.</h2>
+    <a href="contact.html" class="reveal btn-primary">Begin a Conversation</a>
+  </section>
+</main>
+
+<footer class="border-t border-sand-line">
+  <div class="max-w-6xl mx-auto px-6 md:px-10 py-16 grid md:grid-cols-4 gap-12">
+    <div class="md:col-span-2">
+      <p class="font-display text-2xl text-forest mb-4">Bloom</p>
+      <p class="text-sm text-ink-soft max-w-xs leading-relaxed">A wellness-integrated mental health practice helping emotionally aware individuals build sustainable balance.</p>
+    </div>
+    <div>
+      <p class="font-utility text-xs tracking-eyebrow uppercase text-ink-faint mb-4">Explore</p>
+      <ul class="space-y-3 text-sm text-ink-soft">
+        <li><a href="approach.html" class="hover:text-forest">Approach</a></li>
+        <li><a href="services.html" class="hover:text-forest">Services</a></li>
+        <li><a href="journey.html" class="hover:text-forest">The Journey</a></li>
+        <li><a href="about.html" class="hover:text-forest">About</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="font-utility text-xs tracking-eyebrow uppercase text-ink-faint mb-4">A Note on Safety</p>
+      <p class="text-sm text-ink-soft leading-relaxed">Bloom does not provide emergency or crisis intervention. If you are in crisis, please contact your local emergency services or a crisis line in your area.</p>
+    </div>
+  </div>
+  <div class="hairline"></div>
+  <div class="max-w-6xl mx-auto px-6 md:px-10 py-6 flex flex-col sm:flex-row justify-between gap-2 text-xs text-ink-faint">
+    <p>&copy; <span id="year"></span> Bloom &mdash; Psychology with Hannah. All rights reserved.</p>
+    <p>Website structure &amp; copy grounded in the Bloom Brand &amp; Service Frameworks.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
